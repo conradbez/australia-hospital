@@ -7,6 +7,11 @@ Every figure is checked against the sources in [reference-table.md](reference-ta
 - **Beds per 1,000 people:** Public beds fell −2.0% over 2015–16 to 2024–25 (2.56 → 2.51). No private bed figure available.
 - **Time in the ED for patients who end up admitted, 90th percentile (worst 10%):** Rose +8 hrs 24 mins (+72%) from 2014–15 to 2025–26 (11 hrs 41 mins → 20 hrs 5 mins). This is measured from arrival, including time in the waiting room, until the patient physically leaves the ED. It excludes time in ED short-stay units.
 - **Admitted ED patients staying >4 hours:** Rose +17 percentage points from 2014–15 to 2024–25 (53% → 70%) and reached 72% in 2025–26. Before that, it fell from 70% in 2011–12 to a low of 51% (2015–16 to 2017–18).
+- **Hospital-caused infections:** Golden staph bloodstream infections (SABSI) caught in public hospitals stayed flat at \~0.7 per 10,000 patient days: 0.73 in 2015–16 (1,440 cases) → 0.74 in 2024–25 (1,749 cases). Case numbers rose +21% because there were more patient days. Infections are the most common hospital-acquired complication (29% of them in 2024–25). Private hospitals report voluntarily (22% of them): 0.31 per 10,000 patient days in 2024–25. [\*][aihw-sabsi15] [\*][aihw-safety]
+- **Hospital mistakes and harm, by severity (public hospitals):**
+  - **Sentinel events (death or very serious harm, such as wrong-site surgery, instruments left inside, fatal medication errors):** 82 in 2015–16 → 79 in 2023–24. 69.6% of the 2023–24 events were medication errors. The national list changed from 8 to 10 event types in 2018–19, so the two years aren't strictly comparable. [\*][rogs18] [\*][rogs26]
+  - **Hospital-acquired complications (16 serious, mostly preventable complications, such as infections, falls with injury, pressure injuries):** 2.0 per 100 hospitalisations in 2020–21 → 2.2 in 2024–25 (220,000 hospitalisations nationally). No figure on this basis for 2015–16: the AIHW series starts in 2020–21. [\*][aihw-hac]
+  - **Adverse events of any kind (any recorded harm during the stay):** flat at 6.6 per 100 separations, 2015–16 → 2023–24. [\*][rogs18] [\*][rogs26]
 - **Population aged 65 and over:** Rose +2.6 percentage points (+17.5% relative share) from June 2015 to June 2025 (14.9% → 17.5% of Australia's population; 3.55M → 4.84M people). [\*][abs-erp]
 - **Life expectancy at birth (2023):** Australia 83.0 years, near the top of the peer group alongside Switzerland (84.1), ahead of the Netherlands (81.8) and the United Kingdom (81.0), and 4.6 years above the United States (78.4). [\*][oecd-le]
 - **PPP health spend per person (2023):** Australia sits mid-pack at $7,574: below the Netherlands ($8,151) and Switzerland ($9,246), above the UK ($6,664), and 46% below the United States ($13,933). [\*][oecd-sha]
@@ -29,3 +34,8 @@ Every figure is checked against the sources in [reference-table.md](reference-ta
 [bfs-cancer]: https://www.bfs.admin.ch/asset/en/19204988
 [nhfb]: https://www.parliament.act.gov.au/__data/assets/pdf_file/0009/2998809/List_National-Health-Funding-Body-NHFB-Annual-Report-2024-25.pdf#page=53
 [lsdp]: https://www.aph.gov.au/Parliamentary_Business/Committees/House/Former_Committees/Health_Aged_Care_and_Sport/Newdrugs/Report/section?id=committees/reportrep/024755/77601
+[aihw-sabsi15]: https://www.aihw.gov.au/reports/hospitals/ahs-2015-16-sab/contents/overview
+[aihw-safety]: https://www.aihw.gov.au/hospitals/topics/admitted-patient-safety-and-quality
+[aihw-hac]: https://www.aihw.gov.au/hospitals/topics/admitted-patient-safety-and-quality/hospital-acquired-complications
+[rogs18]: https://assets.pc.gov.au/ongoing/report-on-government-services/2018/data-downloads/rogs-2018-parte-chapter12.docx
+[rogs26]: https://www.pc.gov.au/ongoing/report-on-government-services/health/public-hospitals/
